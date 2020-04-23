@@ -8,3 +8,21 @@ Focused on the needs and inputs of the [Machinekit](https://www.machinekit.io/) 
 > includes over 150 building blocks for digital logic, motion, control loops, signal processing, and hardware drivers.
 > Machinekit supports local and networked UI options, including ubiquitous platforms like phones or tablets.
 
+# Objectives
+* Target BeagleBone AI (primarily) and BeagleBone Black/Green/Enhanced (secondarily)
+* Be available reliably for long-term as an open reference for developing machines and more customized capes
+
+## Non-objectives
+
+
+# Feature priority list
+This is a bit different than some people have seen on a feature priority list as it is a hard linear rank-order. There are pricing and size goals interleaved in here and they may look odd to have a priority of a price of $100 be higher priority than a price of $50. What might not be obvious is the design objective to go as far down the feature priority list as possible *in order*. This means that while we'd like to satisfy all the features at $50, either the features or the price need to be the priority, so a priority like a higher price gives us a baseline where if we can't be cheaper than that, simply don't make the board.
+
+This list is a dynamic work-in-progress meant to solicit feedback from the community. Please provide feedback via the [mailing list](https://groups.google.com/d/msg/machinekit/6R-xyzRNpRs/WWC0_IwiAwAJ) and/or [issues list](https://github.com/beagleboard/capes/issues).
+
+* <$300 PCBA + baseline of fully-populated add-on modules required for full software validation
+* <$150 PCBA
+* 4 stepper driver sockets
+* <$100 PCBA
+* 6 stepper driver sockets
+* 4 integrated stepper drivers w/ option for external driver replacement (soldering required)
