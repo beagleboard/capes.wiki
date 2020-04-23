@@ -8,6 +8,8 @@ Focused on the needs and inputs of the [Machinekit](https://www.machinekit.io/) 
 > includes over 150 building blocks for digital logic, motion, control loops, signal processing, and hardware drivers.
 > Machinekit supports local and networked UI options, including ubiquitous platforms like phones or tablets.
 
+Proposal for this was put forward on the [Machinekit mailing list](https://groups.google.com/d/msg/machinekit/6R-xyzRNpRs/WWC0_IwiAwAJ) and [BeagleBoard mailing list](https://groups.google.com/d/msg/beagleboard/5zW4Bgm4dns/c9yLzjf5AQAJ).
+
 # Objectives
 * Target BeagleBone AI (primarily) and BeagleBone Black/Green/Enhanced (secondarily)
 * Be available reliably for long-term as an open reference for developing machines and more customized capes
